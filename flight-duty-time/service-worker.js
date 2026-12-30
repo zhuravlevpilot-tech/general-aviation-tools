@@ -1,5 +1,5 @@
 const PREFIX='fdt381-'+self.registration.scope+'-';
-const CACHE=PREFIX+'v9.3-20261219'+'-analytics-v1';
+const CACHE=PREFIX+'v9.4-20261230'+'-analytics-v1';
 const base=self.registration.scope;
 const urls=['./','./index.html','./manifest.webmanifest','./aviation-analytics.js','./icons/icon-180.png','./icons/icon-192.png','./icons/icon-512.png'].map(p=>new URL(p,base).href);
 self.addEventListener('install',event=>{event.waitUntil((async()=>{const cache=await caches.open(CACHE);await cache.addAll(urls.map(u=>new Request(u,{cache:'reload'})));await self.skipWaiting();})());});
